@@ -1,0 +1,95 @@
+.user-container {
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.user-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.role-badge {
+    background: #4CAF50;
+    color: white;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 1.0em;
+}
+
+.role-badge.instructor {
+    background: #2196F3;
+}
+
+.course-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: rgb(253, 251, 251);
+    border-radius: 5px;
+    margin-bottom: 8px;
+}
+
+.progress-btn {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    float: right;
+    margin-right:5px ;
+}
+.progress-container {
+    width: 350px;
+    height: 15px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    position: relative;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #4CAF50;
+    border-radius: 30px;
+}
+
+.progress-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 0.9em;
+}
+
+.fedback-card{
+    
+    display: flex;
+    justify-content: space-between;
+    width: 100px;
+}
+
+.user-switcher {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+
+}
+
+.user-switcher button {
+    padding: 3px 8px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 3px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.user-switcher button.active {
+    background: #2196F3;
+    color: rgb(255, 251, 251);
+}

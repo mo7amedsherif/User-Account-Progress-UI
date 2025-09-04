@@ -1,0 +1,43 @@
+<div *ngIf="slector" class="user-container">
+    <div class="user-header">
+        <h2>{{ slector.name }}</h2>
+        <span class="role-badge" [class.instructor]="slector.role === 'instructor'">
+        {{ slector.role }}
+        </span>
+    </div>
+
+    <div class="courses-section">
+        <h3>الدورات المسجلة:</h3>
+        <div class="course-card" *ngFor="let course of slector.courses">
+            <div class="course-info">
+                <h4>{{ course.name }}</h4>
+                <div class="progress-container">
+                <div class="progress-bar" [style.width.%]="course.progress"></div>
+                <span class="progress-text">{{ course.progress }}%</span>
+                </div>
+                
+            </div>
+            <div class="fedback-card" >
+                    <i *ngFor="let star of stars" 
+                    class="fa-solid fa-star" [style.color]="star.active ? '#FFD43B' : '#e2dfdf'" 
+                    (click)="activestar(star.id)"></i>
+                </div>
+        <div class="course-actions">
+            <button class="progress-btn" (click)="updateprogress(slector, course.id)">
+                update
+            </button>
+
+        </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="user-switcher">
+    <button 
+    *ngFor="let u of user" 
+    (click)="idslect = u.id"
+    [class.active]="u.id === idslect">
+    {{ u.name }}
+    </button>
+</div>
